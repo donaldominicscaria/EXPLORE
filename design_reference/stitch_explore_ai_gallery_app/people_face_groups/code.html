@@ -1,0 +1,353 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>EXPLORE — People Face Groups</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B5CF6',
+        'on-primary': '#0F0F13',
+        'primary-dark': '#6D28D9',
+        'on-primary-dark': '#F5F3FF',
+        'secondary': '#A78BFA',
+        'on-secondary': '#101014',
+        'background': '#101014',
+        'on-background': '#F5F3FF',
+        'surface': '#19191F',
+        'on-surface': '#F5F3FF',
+        'elevated-surface': '#22222B',
+        'on-elevated-surface': '#F5F3FF',
+        'card-background': '#1E1E27',
+        'on-card-background': '#F5F3FF',
+        'text-primary': '#F5F3FF',
+        'text-secondary': '#A1A1AA',
+        'text-muted': '#71717A',
+        'success': '#22C55E',
+        'on-success': '#101014',
+        'warning': '#F59E0B',
+        'on-warning': '#101014',
+        'error': '#EF4444',
+        'on-error': '#101014',
+        'divider': '#30303A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page-margin': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-[884px] w-full bg-background flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Bar (Shell Parity with Home Dashboard) -->
+    <header class="sticky top-0 z-20 bg-background border-b border-divider px-page-margin py-md flex items-center justify-between gap-md">
+      <div class="flex items-center gap-md">
+        <div class="w-9 h-9 rounded-md bg-surface border border-divider flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 19V14C10 11.7909 11.7909 10 14 10H19" stroke="#8B5CF6" stroke-width="3.5" stroke-linecap="round"></path>
+            <path d="M37 10H42C44.2091 10 46 11.7909 46 14V19" stroke="#8B5CF6" stroke-width="3.5" stroke-linecap="round"></path>
+            <path d="M46 37V42C46 44.2091 44.2091 46 42 46H37" stroke="#8B5CF6" stroke-width="3.5" stroke-linecap="round"></path>
+            <path d="M19 46H14C11.7909 46 10 44.2091 10 42V37" stroke="#8B5CF6" stroke-width="3.5" stroke-linecap="round"></path>
+            <path d="M20 23.5C20 19.3579 23.5817 16 28 16C32.4183 16 36 19.3579 36 23.5" stroke="#F5F3FF" stroke-width="3" stroke-linecap="round"></path>
+            <circle cx="23.5" cy="24.5" r="2" fill="#A78BFA"></circle>
+            <circle cx="32.5" cy="24.5" r="2" fill="#A78BFA"></circle>
+            <path d="M22.5 36.5C24.05 38.2 25.95 39 28 39C30.05 39 31.95 38.2 33.5 36.5" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary">People</h1>
+      </div>
+
+      <div class="flex items-center gap-sm">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Scan for new faces" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface border border-divider text-on-surface transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">face_retouching_natural</span>
+        </button>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Account and storage settings" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface border border-divider text-on-surface transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">tune</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pt-lg pb-[96px] flex flex-col gap-xl">
+
+      <!-- Search People Input (52dp height) -->
+      <div class="relative flex items-center">
+        <span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-lg pointer-events-none" aria-hidden="true">search</span>
+        <input id="people-search" type="search" placeholder="Search people by name..." aria-label="Search people by name" class="w-full min-h-[52px] pl-12 pr-lg rounded-md bg-surface border border-divider font-body text-body-md text-text-primary placeholder:text-text-secondary focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary">
+      </div>
+
+      <!-- Unnamed Face Clusters Section -->
+      <section class="flex flex-col gap-md" aria-labelledby="unnamed-heading">
+        <div class="flex items-center justify-between gap-md">
+          <h2 id="unnamed-heading" data-component-id="typography-section" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">Needs a name</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary tabular-nums">3 clusters</span>
+        </div>
+
+        <div class="rounded-xl bg-card-background border border-divider p-lg flex items-center justify-between gap-md">
+          <div class="flex items-center gap-md">
+            <div class="flex -space-x-3">
+              <div class="w-11 h-11 rounded-full bg-elevated-surface border-2 border-dashed border-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">face</span>
+              </div>
+              <div class="w-11 h-11 rounded-full bg-elevated-surface border-2 border-dashed border-divider flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px] text-text-secondary" aria-hidden="true">face</span>
+              </div>
+              <div class="w-11 h-11 rounded-full bg-elevated-surface border-2 border-dashed border-divider flex items-center justify-center font-label text-label-sm text-text-secondary tabular-nums">+1</div>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-text-primary">24 ungrouped photos</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary">Tap to label or merge</span>
+            </div>
+          </div>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[36px] px-lg rounded-full bg-primary-dark text-on-primary-dark font-label text-label-md shrink-0 transition-opacity duration-state-change ease-state-change hover:opacity-90">
+            <span data-design-text-token="label-md">Name</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Filter Chips -->
+      <section class="flex items-center gap-sm overflow-x-auto no-scrollbar" aria-label="People filters">
+        <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" data-group-filter="all" class="group-filter-chip inline-flex items-center justify-center min-h-[36px] px-lg rounded-full bg-primary-dark text-on-primary-dark font-label text-label-md shrink-0 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">All people</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-group-filter="favorite" class="group-filter-chip inline-flex items-center justify-center min-h-[36px] px-lg rounded-full bg-surface border border-divider text-text-secondary font-label text-label-md shrink-0 transition-colors duration-state-change ease-state-change hover:bg-elevated-surface hover:text-text-primary">
+          <span data-design-text-token="label-md">Pinned</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-group-filter="frequent" class="group-filter-chip inline-flex items-center justify-center min-h-[36px] px-lg rounded-full bg-surface border border-divider text-text-secondary font-label text-label-md shrink-0 transition-colors duration-state-change ease-state-change hover:bg-elevated-surface hover:text-text-primary">
+          <span data-design-text-token="label-md">Most photos</span>
+        </button>
+      </section>
+
+      <!-- Face Groups Grid -->
+      <section class="flex flex-col gap-md" aria-labelledby="groups-heading">
+        <div class="flex items-baseline justify-between gap-md">
+          <h2 id="groups-heading" data-component-id="typography-section" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-text-primary">Face groups</h2>
+          <span id="visible-count" data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">6 shown</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-md items-stretch">
+          <!-- Person Card 1 -->
+          <a href="#elena" data-name="elena rostova" data-tags="favorite frequent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="person-card rounded-lg bg-card-background border border-divider p-md flex flex-col gap-md h-full transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDH0ucoT1nv1s7PDTsNFNhqdDfSbRFa-LPpM3nBtIh4vt3CQS_Ui5ymIJKIWxl_f1KEtH-CQ-XxK-3XDk5Mx4nivpuj1d8Z3vxvyXRkGPAPnl72-x4I_2DmlCbZX-y2q70H_YWQ2e-Hhbj-IXXBmf4h9fPOitYlwUlZs5pJIi3F1YkefINkc1qkL1Yuz39I_VpAN4UWFFp-KsBtxtoT_1k4gpUihGxzgTc5LUjeLnxISFhzICg" alt="Elena Rostova" class="w-full h-36 rounded-md object-cover">
+              <span class="w-7 h-7 rounded-full bg-background border border-divider flex items-center justify-center absolute top-sm right-sm" aria-label="Pinned person">
+                <span class="material-symbols-outlined text-[15px] text-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-text-primary">Elena Rostova</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">148 photos</span>
+            </div>
+          </a>
+
+          <!-- Person Card 2 -->
+          <a href="#marcus" data-name="marcus chen" data-tags="favorite frequent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="person-card rounded-lg bg-card-background border border-divider p-md flex flex-col gap-md h-full transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPdI8oQCXQxiXgfR60tASiQ21BBzFv0Vsp8-Y6CMj4mRgklh7Q6nDi7TLEkjgpAENZOuMhZ3f0lRkvn7smcchCp0woB6loJrsw7WSCMI8HBhvxZmf0zujqlGp0HOnb7m9gnOXJ6aynKO_Px0nSpTyOaQHX_uLM_04VjcvZUTw2Yy6qXd-D6ErVXTU6Vmg8YjODgyYyQ4jgJxu9J0T2MZPoxx6QIxcU0WekivWN8tzoObh1HZd" alt="Marcus Chen" class="w-full h-36 rounded-md object-cover">
+              <span class="w-7 h-7 rounded-full bg-background border border-divider flex items-center justify-center absolute top-sm right-sm" aria-label="Pinned person">
+                <span class="material-symbols-outlined text-[15px] text-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-text-primary">Marcus Chen</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">86 photos</span>
+            </div>
+          </a>
+
+          <!-- Person Card 3 -->
+          <a href="#maya" data-name="maya lin" data-tags="frequent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="person-card rounded-lg bg-card-background border border-divider p-md flex flex-col gap-md h-full transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCytGMIEKtFlnwNyRg79MXULNqQZaePeLq3G2eQAZZlYnnTxuj9l0YVvD9Qm-emOS91Ltfwce_kFKU3tCBFVre9880ycyVK-Qi4s_DB9eOzCnd5EEWgkPtVm0RpkjEbOr8LwOe-RM8awDJ1itAnfwc7Di4PoY4ui9_H7qzvjmQ34bcuJXo2BW0dDHYe_kN1ldPFuaG47RiZZG_weYM200q4tuT8GdAvC1Tjg70dIyxEnf5u" alt="Maya Lin" class="w-full h-36 rounded-md object-cover">
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-text-primary">Maya Lin</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">64 photos</span>
+            </div>
+          </a>
+
+          <!-- Person Card 4 -->
+          <a href="#sofia" data-name="sofia alvarez" data-tags="favorite" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="person-card rounded-lg bg-card-background border border-divider p-md flex flex-col gap-md h-full transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdkCjGXsyJJDHn3ihmgLZdIYbWQnAin35hJ9Ywa8VPQkQDd05p83fejNBAZ2BNk_aVfMZPRQQEKqDoDVP2T6uSLNJuBlwhR-gFCFX__GM0Z_fGLVYmcinyycPs-YQLpmRbb37iRZepW3q1w2ViggjXfMq9QsZLgh5z-2XnzG-ruCIJ2RzDHBErVenitu9zQMNeyEEapIjueYnHGIfssTcRU13ETJZ87J8B7qk4w2rLS7ykj98" alt="Sofia Alvarez" class="w-full h-36 rounded-md object-cover">
+              <span class="w-7 h-7 rounded-full bg-background border border-divider flex items-center justify-center absolute top-sm right-sm" aria-label="Pinned person">
+                <span class="material-symbols-outlined text-[15px] text-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-text-primary">Sofia Alvarez</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">52 photos</span>
+            </div>
+          </a>
+
+          <!-- Person Card 5 -->
+          <a href="#liam" data-name="liam carter" data-tags data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="person-card rounded-lg bg-card-background border border-divider p-md flex flex-col gap-md h-full transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrANZGzNqNINF_PpZLcw9nC3Xhfx9vWmf1tGkirAGUxXa7YKFG_C8xP1VXx0W4aQv_eSzSweyigKptJ5-8nLGb8P3dbWaRTt2MVNwapV3s7EYVhaTR7vkx6kHXMyaQdAVqT0mZFHXw4Pn0ttWAtXTMdJrdNQj8gMDXo7rsSpPYp9VBkh3PQKBtOuc2IVDoVzZdAUWTWzL9cb8LFxV1xtqEl1VJJeZgUqjq1EFZ59UepDWM2hdg" alt="Liam Carter" class="w-full h-36 rounded-md object-cover">
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-text-primary">Liam Carter</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">39 photos</span>
+            </div>
+          </a>
+
+          <!-- Person Card 6 -->
+          <a href="#noah" data-name="noah bennett" data-tags data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="person-card rounded-lg bg-card-background border border-divider p-md flex flex-col gap-md h-full transition-colors duration-state-change ease-state-change hover:bg-elevated-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCH8-PuDEwOJpwpZV7VJh15sZN2YTBuZxktIx8AOQXvw_5OH15KatmX9txtTrkW4jvsPws-cwMXun4aXzGRoUT4KtabL3gv5WHSvOS6ieJYaslU7fMpXu8LRgyyFMHZIOg1WB8j4Fxh2ar0GbkysOyS4g9MX__y_xtDR4AR5bZqp8_vcNfjkqXD5wC8zXTi4tITvHTRVfbkOf_4QxN2MonwGQS-AEnZ680fODP0vzPe5dXxeA" alt="Noah Bennett" class="w-full h-36 rounded-md object-cover">
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-text-primary">Noah Bennett</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-text-secondary tabular-nums">27 photos</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (72dp Material 3, Shell Parity) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 inset-x-0 z-30 h-[72px] bg-surface border-t border-divider px-md flex items-center justify-around">
+      <a href="#home" class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] gap-xs text-text-secondary hover:text-text-primary">
+        <span class="w-14 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Home</span>
+      </a>
+
+      <a href="#people" aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] gap-xs">
+        <span class="w-14 h-8 rounded-full bg-primary-dark text-on-primary-dark flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">group</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-text-primary">People</span>
+      </a>
+
+      <a href="#albums" class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] gap-xs text-text-secondary hover:text-text-primary">
+        <span class="w-14 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_library</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Albums</span>
+      </a>
+
+      <a href="#search" class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] gap-xs text-text-secondary hover:text-text-primary">
+        <span class="w-14 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Search</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('people-search');
+      var filterChips = document.querySelectorAll('.group-filter-chip');
+      var cards = document.querySelectorAll('.person-card');
+      var countEl = document.getElementById('visible-count');
+      var activeFilter = 'all';
+
+      function applyFilters() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function (card) {
+          var name = card.getAttribute('data-name') || '';
+          var tags = (card.getAttribute('data-tags') || '').split(' ');
+          var matchesQuery = !query || name.indexOf(query) !== -1;
+          var matchesTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+          if (matchesQuery && matchesTag) {
+            card.removeAttribute('hidden');
+            shown++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+        if (countEl) {
+          countEl.textContent = shown + ' shown';
+        }
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-group-filter') || 'all';
+          filterChips.forEach(function (c) {
+            var isActive = c === chip;
+            c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            c.className = isActive
+              ? 'group-filter-chip inline-flex items-center justify-center min-h-[36px] px-lg rounded-full bg-primary-dark text-on-primary-dark font-label text-label-md shrink-0 transition-colors duration-state-change ease-state-change'
+              : 'group-filter-chip inline-flex items-center justify-center min-h-[36px] px-lg rounded-full bg-surface border border-divider text-text-secondary font-label text-label-md shrink-0 transition-colors duration-state-change ease-state-change hover:bg-elevated-surface hover:text-text-primary';
+          });
+          applyFilters();
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

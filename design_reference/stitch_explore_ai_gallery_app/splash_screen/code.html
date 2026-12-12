@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>EXPLORE — Splash Screen</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B5CF6',
+        'on-primary': '#0F0F13',
+        'primary-dark': '#6D28D9',
+        'on-primary-dark': '#F5F3FF',
+        'secondary': '#A78BFA',
+        'on-secondary': '#101014',
+        'background': '#101014',
+        'on-background': '#F5F3FF',
+        'surface': '#19191F',
+        'on-surface': '#F5F3FF',
+        'elevated-surface': '#22222B',
+        'on-elevated-surface': '#F5F3FF',
+        'card-background': '#1E1E27',
+        'on-card-background': '#F5F3FF',
+        'text-primary': '#F5F3FF',
+        'text-secondary': '#A1A1AA',
+        'text-muted': '#71717A',
+        'success': '#22C55E',
+        'on-success': '#101014',
+        'warning': '#F59E0B',
+        'on-warning': '#101014',
+        'error': '#EF4444',
+        'on-error': '#101014',
+        'divider': '#30303A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'page-margin': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <main class="min-h-[884px] w-full bg-background flex flex-col justify-between px-page-margin pt-2xl pb-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top system inset spacer -->
+    <div class="h-xl" aria-hidden="true"></div>
+
+    <!-- Center Brand Mark & Wordmark -->
+    <section class="flex flex-col items-center justify-center gap-xl my-auto" aria-label="EXPLORE brand identity">
+
+      <!-- Minimal Abstract Face-Inspired Logo -->
+      <div class="w-24 h-24 rounded-xl bg-surface border border-divider flex items-center justify-center">
+        <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EXPLORE abstract face logo">
+          <defs>
+            <linearGradient id="exploreViolet" x1="8" y1="8" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#A78BFA"></stop>
+              <stop offset="55%" stop-color="#8B5CF6"></stop>
+              <stop offset="100%" stop-color="#6D28D9"></stop>
+            </linearGradient>
+          </defs>
+          <!-- Outer viewfinder / gallery frame corners -->
+          <path d="M10 19V14C10 11.7909 11.7909 10 14 10H19" stroke="url(#exploreViolet)" stroke-width="2.5" stroke-linecap="round"></path>
+          <path d="M37 10H42C44.2091 10 46 11.7909 46 14V19" stroke="url(#exploreViolet)" stroke-width="2.5" stroke-linecap="round"></path>
+          <path d="M46 37V42C46 44.2091 44.2091 46 42 46H37" stroke="url(#exploreViolet)" stroke-width="2.5" stroke-linecap="round"></path>
+          <path d="M19 46H14C11.7909 46 10 44.2091 10 42V37" stroke="url(#exploreViolet)" stroke-width="2.5" stroke-linecap="round"></path>
+
+          <!-- Minimal continuous abstract face silhouette -->
+          <path d="M20 23.5C20 19.3579 23.5817 16 28 16C32.4183 16 36 19.3579 36 23.5" stroke="#F5F3FF" stroke-width="2.25" stroke-linecap="round"></path>
+          <!-- Left & right eye focal points -->
+          <circle cx="23.5" cy="24.5" r="1.75" fill="#A78BFA"></circle>
+          <circle cx="32.5" cy="24.5" r="1.75" fill="#A78BFA"></circle>
+          <!-- Subtle nose-to-chin abstract contour -->
+          <path d="M28 24.5V30.5C28 31.6046 27.1046 32.5 26 32.5" stroke="#F5F3FF" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M22.5 36.5C24.05 38.2 25.95 39 28 39C30.05 39 31.95 38.2 33.5 36.5" stroke="url(#exploreViolet)" stroke-width="2.25" stroke-linecap="round"></path>
+        </svg>
+      </div>
+
+      <!-- App Name & Tagline -->
+      <div class="flex flex-col items-center text-center gap-sm">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-text-primary">EXPLORE</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-text-secondary text-pretty">Every face has a place.</p>
+      </div>
+
+    </section>
+
+    <!-- Bottom Initialization Status & Android System Gesture Inset -->
+    <footer class="flex flex-col items-center gap-xl">
+      <div class="flex flex-col items-center gap-sm" role="status" aria-label="Preparing photo library">
+        <div class="w-24 h-1 rounded-full bg-surface overflow-hidden">
+          <div class="w-10 h-1 rounded-full bg-primary"></div>
+        </div>
+        <span data-component-id="typography-meta" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">On-device face indexing</span>
+      </div>
+
+      <!-- Android edge-to-edge gesture bar -->
+      <div class="w-28 h-1 rounded-full bg-divider" aria-hidden="true"></div>
+    </footer>
+
+  </main>
+
+
+
+</body></html>
